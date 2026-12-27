@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Added
 
 - **Change icon.** Pick between the default icon and four alternate circle or squircle icons in Appearance settings; the choice applies across the window, taskbar, Dock, and Windows tray.
+- **Speed dial on Home.** When signed in, Home now shows YouTube Music's Speed dial as a scrollable shelf of squircle artwork tiles with overlaid titles above the other shelves.
 
 ## [0.9.8] - 2026-12-25
 
